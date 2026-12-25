@@ -1,3 +1,23 @@
+<!-- JEROMEX-LICENSE-START -->
+<div align="center">
+
+![Closed Source](https://img.shields.io/badge/Source-Closed-e11d48?style=for-the-badge)
+![Private Use](https://img.shields.io/badge/License-Private_Use_Only-0891b2?style=for-the-badge)
+![Freeware](https://img.shields.io/badge/Price-Freeware-16a34a?style=for-the-badge)
+![Commercial Use](https://img.shields.io/badge/Commercial_Use-Prohibited-dc2626?style=for-the-badge)
+
+**Proprietary Software · Free for private use only**
+
+Kostenlose Privatnutzung · Keine kommerzielle Nutzung · Closed Source
+
+[License / Lizenz](LICENSE)
+
+Copyright © 2026 Malte Speck (JeromeX)
+
+</div>
+
+<!-- JEROMEX-LICENSE-END -->
+
 # PIWIGO-DIRECT-RE-STORE-TOOL
 A powerful, standalone Windows tool designed to restore images in a **Piwigo Gallery**. It intelligently matches local backup files against the Piwigo database and uploads them via SCP directly into the correct directory structure on the server.
 
